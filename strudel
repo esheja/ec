@@ -1,0 +1,18 @@
+setcpm(93)
+stack(
+  sound("bd bd bd bd")
+    .lpf(100)
+    .gain(0.2)
+    .decay(0.5)
+    .scope(),
+  note("[G3, C4, Eb4] [G3, Bb3, D4] [Bb3, D4, F4] [F3, A3, C4]")
+    .noise(0.2)
+    .gain(0.5)
+    .adsr("0:.12:.3:.2")
+    .lpf(800)
+    .sound('sawtooth')
+    .tremolosync(32)
+    .tremoloskew(0.5)
+    .tremolodepth(0.75)
+    .scope()
+)
